@@ -1,4 +1,4 @@
-# OS-Capstone-project
+
 # OS Resource Simulator
 
 ## Project Overview
